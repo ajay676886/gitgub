@@ -1,0 +1,2 @@
+Fake News Detection System
+Developed a Fake News Detection System that uses TF-IDF Vectorization and Logistic Regression to analyze and classify news articles as real or fake. The system performs text preprocessing, extracts meaningful features from news content, and predicts authenticity with confidence scores. Built using Python, Flask, and MySQL, it supports both text and URL-based news analysis while storing prediction results in a database for future reference.
